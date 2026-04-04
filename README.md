@@ -1,7 +1,7 @@
 # Videogames REST API & Client
 
 ## About The Project
-This is a Full-Stack application built to practice backend development, database integration, and client-server communication. It features a RESTful API built with Java and Spring Boot that manages a videogame catalog, connected to a PostgreSQL database. It also includes a Python client to test the endpoints and handle JSON data.
+A Full-Stack application built to practice backend development, database integration, and client-server communication. It features a RESTful API built with Java and Spring Boot that manages a videogame catalog, connected to a PostgreSQL database. It also includes a Python client to test the endpoints and handle JSON data.
 
 ## Built With (Tech Stack)
 * **Backend:** Java, Spring Boot, Hibernate / Spring Data JPA
